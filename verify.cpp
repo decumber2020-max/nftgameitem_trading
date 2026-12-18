@@ -1,4 +1,4 @@
-// verify.cpp - Part 10: checks the whole chain (Member 3)
+// verify.cpp - Part 10: checks the whole chain 
 // We walk from the genesis block to the last block with a pointer. For each block we check:
 //   (a) the hash is correct   (b) the previous-hash link   (c) proof of work
 //   (d) transaction hashes and Merkle root   (e) signatures
