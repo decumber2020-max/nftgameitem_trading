@@ -1,4 +1,4 @@
-// mining.cpp - Part 7: creating blocks and proof of work (Member 3)
+// mining.cpp - Part 7: creating blocks and proof of work 
 #include <iostream>
 #include <string>
 #include <ctime>
